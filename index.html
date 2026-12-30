@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Ana & Erik</title>
+
+    <!-- Font & Ikon Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MUSIK LATAR -->
+    <audio id="musikLatar" loop>
+        <source src="Ana&Erik.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- 1. COVER / SAMPUL DEPAN -->
+    <div id="sampul">
+        <p style="letter-spacing: 4px; font-size: 0.85rem;">THE WEDDING</p>
+        <h1>Ana & Erik</h1>
+        <br>Ahad, 24 Januari 2027
+        <br>16 Sya'ban 1448 H
+        <p style="font-size: 0.9rem; margin: 5px 20px; text-align: center;">Kepada Yth. Bapak / Ibu / Saudara / i :</p>
+        <h5 style="color: #2c7a7b;" id="namaTamuUndangan">namaTamu</h5>
+        <button class="btn-buka" onclick="bukaUndangan()"><i class="fa-solid fa-envelope-open" style="margin-right: 8px;"></i> Buka Undangan</button>
+    </div>
+
+    <!-- TOMBOL MUSIK MELAYANG -->
+    <button id="btnMusik" onclick="toggleMusik()" style="position: fixed; bottom: 140px; right: 20px; z-index: 95; background: #2c7a7b; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); cursor: pointer; display: flex; align-items: center; justify-content: center;">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <!-- TOMBOL AUTO SCROLL MELAYANG -->
+    <button id="btnAutoScroll" onclick="toggleAutoScroll()" style="position: fixed; bottom: 85px; right: 20px; z-index: 95; background: #2c7a7b; color: white; border: none; border-radius: 50%; width: 45px; height: 45px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); cursor: pointer; display: flex; align-items: center; justify-content: center;">
+        <i class="fa-solid fa-play"></i>
+    </button>
+
+    <!-- NAVBAR BAWAH -->
+    <div class="navbar-bawah">
+        <a href="#mempelai" class="nav-link"><i class="fa-solid fa-heart"></i>Mempelai</a>
+        <a href="#acara" class="nav-link"><i class="fa-solid fa-calendar-days"></i>Acara</a>
+        <a href="#cerita" class="nav-link"><i class="fa-solid fa-book-open"></i>Cerita</a>
+        <a href="#hadiah" class="nav-link"><i class="fa-solid fa-gift"></i>Hadiah</a>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="konten">
+
+        <!-- SECTION 1: MEMPELAI (STAGGERED / DELAY FADE) -->
+        <div class="section fade-in-up" id="mempelai">
+            <h2 class="anim-item fade-in-down stagger-1">Save The Date</h2>
+            <p class="anim-item fade-in-up stagger-1" style="font-style: italic; font-size: 0.9rem; color: #777;">وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةًۗ اِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّقَوْمٍ يَّتَفَكَّرُوْنَ</p>
+            <p class="anim-item fade-in-up stagger-2" style="font-style: italic; font-size: 0.9rem; color: #777;">Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu istri-istri dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya.</p>
+            <h5 class="anim-item fade-in-up stagger-2">- Ar-Rum . Ayat 21 -</h5>
+            <hr class="anim-item fade-in-zoom" style="border:0; border-top:1px solid #2a788042; margin:20px 0;">
+
+            <img class="foto-mempelai anim-item fade-in-zoom stagger-3" src="Ana.jpg" alt="Ana">
+            <div class="nama-mempelai anim-item fade-in-up stagger-3">Nailil Muawwanah, S.Pd</div>
+            <p class="anim-item fade-in-up stagger-3" style="font-weight: 500;">(Ana)</p>
+            <p class="anim-item fade-in-up stagger-3" style="font-size: 0.9rem; color: #666; margin-top: 5px;">Putri Dari Bapak Ali Ridho, S.Pd.I & Ibu Toyimah Fitri Ningsih, S.Pd.I</p>
+
+            <div class="anim-item fade-in-zoom stagger-4" style="font-family: 'Great Vibes', cursive; font-size: 2.5rem; margin: 20px 0; color: #2c7a7b;">Dengan</div>
+
+            <img class="foto-mempelai anim-item fade-in-zoom stagger-5" src="Erik.jpg" alt="Erik">
+            <div class="nama-mempelai anim-item fade-in-up stagger-5">Zerik Perdiansah</div>
+            <p class="anim-item fade-in-up stagger-5" style="font-weight: 500;">(Erik)</p>
+            <p class="anim-item fade-in-up stagger-5" style="font-size: 0.9rem; color: #666; margin-top: 5px;">Putra Dari Bapak Alm. Zulherman & Ibu Nuryati</p>
+        </div>
+
+        <!-- SECTION 2: DETAIL ACARA & MAPS & COUNTDOWN -->
+        <div class="section fade-in-zoom" id="acara">
+            <h2 class="anim-item fade-in-down">Waktu & Tempat</h2>
+
+            <!-- RESEPSI -->
+            <div class="anim-item fade-in-up" style="background: #2e76761c; padding: 20px; border-radius: 12px; margin-bottom: 20px; border: 1px solid #2a788042; text-align: left;">
+                <h4 class="anim-item fade-in-down" style="color: #2c7a7b; text-align: center; margin-bottom: 10px;"><i class="fa-solid fa-cake-candles"></i> RESEPSI PERNIKAHAN</h4>
+                <p class="anim-item fade-in-up"><strong>Hari/Tanggal:</strong> Ahad, 24 Januari 2027 <br><small style="color:#888;">(16 Sya'ban 1448 H)</small></p>
+                <p class="anim-item fade-in-up"><strong>Jam Resepsi:</strong> 11:00 WIB s/d Selesai</p>
+                <p class="anim-item fade-in-up"><strong>Alamat Resepsi:</strong> Kediaman Mempelai Wanita</p>
+                <p class="anim-item fade-in-up" style="font-size: 0.85rem; color: #666; margin-top: 5px;"><i class="fa-solid fa-home"></i> Kediaman Mempelai Wanita (Jl. Karya IV Perumahan Panorama Siak Hulu Blok B2 No. 07, RT 002 RW 010, Tanah Merah, Siak Hulu, Kampar, Riau)</p>
+
+                <div class="maps-wrapper anim-item fade-in-zoom">
+                    <iframe src="https://maps.google.com/maps?q=Jl.+Karya+IV+Perumahan+Panorama+Siak+Hulu+Blok+B2+No.+07,+RT+002+RW+010,+Tanah+Merah,+Siak+Hulu,+Kampar,+Riau&z=15&output=embed" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <center>
+                    <a href="https://maps.app.goo.gl/DuN17zpNg3LTu3pq7" target="_blank" class="btn-maps anim-item fade-in-up">
+                        <i class="fa-solid fa-map-location-dot"></i> Petunjuk Rute Google Maps
+                    </a>
+                </center>
+            </div>
+
+            <!-- FITUR TOMBOL SIKRONISASI KALENDER -->
+            <center class="anim-item fade-in-zoom" style="margin-top: 15px;">
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Resepsi+Pernikahan+Ana+%26+Erik&dates=20270124T040000Z/20270124T110000Z&details=Resepsi+Pernikahan+Ana+%26+Erik+(Ahad,+24+Januari+2027+%2F+16+Sya%27ban+1448+H,+11:00+WIB+s/d+Selesai)&location=Kediaman+Mempelai+Wanita+(Jl.+Karya+IV+Perumahan+Panorama+Siak+Hulu+Blok+B2+No.+07,+RT+002+RW+010,+Tanah+Merah,+Siak+Hulu,+Kampar,+Riau)" target="_blank" class="btn-kalender anim-item fade-in-up">
+                    <i class="fa-solid fa-calendar-plus"></i> Simpan ke Kalender
+                </a>
+            </center>
+
+            <hr class="anim-item fade-in-zoom" style="border:0; border-top:1px solid #2a788042; margin:20px 0;">
+
+            <h4 class="anim-item fade-in-down" style="font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 10px;">HITUNG MUNDUR HARI</h4>
+            <div class="timer-box anim-item fade-in-zoom">
+                <div class="timer-item anim-item fade-in-zoom" id="hari">00<span>Hari</span></div>
+                <div class="timer-item anim-item fade-in-zoom" id="jam">00<span>Jam</span></div>
+                <div class="timer-item anim-item fade-in-zoom" id="menit">00<span>Menit</span></div>
+                <div class="timer-item anim-item fade-in-zoom" id="detik">00<span>Detik</span></div>
+            </div>
+        </div>
+
+        <!-- SECTION 3: LOVE STORY -->
+        <div class="section fade-in-up" id="cerita">
+            <h2 class="anim-item fade-in-down">Our Love Story</h2>
+            <p class="anim-item fade-in-up" style="font-size:0.9rem; color:#777; margin-bottom:20px;">Rangkaian takdir indah menyatukan dua hati</p>
+
+            <div class="timeline">
+                <div class="timeline-item anim-item fade-in-up">
+                    <div class="timeline-date anim-item fade-in-down">2020</div>
+                    <div class="timeline-title anim-item fade-in-down">Awal Bertemu</div>
+                    <p class="anim-item fade-in-up" style="font-size: 0.85rem; color:#666;">Kisah ini berawal dari pertemuan kita di bulan oktober 2020.</p>
+                </div>
+                <div class="timeline-item anim-item fade-in-up">
+                    <div class="timeline-date anim-item fade-in-down">2023</div>
+                    <div class="timeline-title anim-item fade-in-down">Jadian</div>
+                    <p class="anim-item fade-in-up" style="font-size: 0.85rem; color:#666;">Dan kita bertemu lagi di bulan April tahun 2023 menjalani hubungan selama 3 tahun, akhirnya kita berkomitmen untuk masa depan hubungan kita di tahun 2026.</p>
+                </div>
+                <div class="timeline-item anim-item fade-in-up">
+                    <div class="timeline-date anim-item fade-in-down">2026</div>
+                    <div class="timeline-title anim-item fade-in-down">Lamaran</div>
+                    <p class="anim-item fade-in-up" style="font-size: 0.85rem; color:#666;">Erik memberanikan diri membawa keluarganya bersilaturrahmi kerumah ku, dan meminta ku untuk menikah dengannya.</p>
+                </div>
+            </div>
+
+            <h4 class="anim-item fade-in-up" style="font-size: 0.95rem; margin-top: 25px; color:#555;">TURUT MENGUNDANG:</h4>
+            <p class="anim-item fade-in-up" style="font-weight: bold; color: #2c7a7b;">Seluruh Keluarga Besar Kedua Mempelai</p>
+        </div>
+
+        <!-- SECTION 5: SLOT REKENING TITIP HADIAH -->
+        <div class="section fade-in-zoom" id="hadiah">
+            <h2 class="anim-item fade-in-down">Wedding Gift</h2>
+            <p class="anim-item fade-in-up" style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">Doa restu Bapak/Ibu/Saudara/i merupakan hadiah terbaik bagi kami. Tetapi jika memberi merupakan tanda kasih, kami dengan senang hati menerimanya. Semoga kebaikan, keberkahan dan kesehatan selalu diberikan kepada kita semua.</p>
+            <h4 class="anim-item fade-in-zoom">Aamiin...</h4>
+
+            <div class="grid-rekening anim-item fade-in-up">
+                <div class="card-rekening anim-item fade-in-zoom">
+                    <strong><i class="fa-solid fa-credit-card"></i> BANK BSI</strong><br>
+                    <span id="rekBca">7373277252</span><br>
+                    <small>a.n. Nailil Muawwanah</small>
+                    <button class="btn-salin" onclick="salinTeks('rekBca')">Salin</button>
+                </div>
+                <div class="card-rekening anim-item fade-in-zoom">
+                    <strong><i class="fa-solid fa-credit-card"></i> BANK BCA</strong><br>
+                    <span id="rekBni">5965035343</span><br>
+                    <small>a.n. Nuryati</small>
+                    <button class="btn-salin" onclick="salinTeks('rekBni')">Salin</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 6: RSVP & KOTAK UCAPAN -->
+        <div class="section fade-in-up" id="rsvp">
+            <h2 class="anim-item fade-in-down">Konfirmasi Kehadiran</h2>
+            <form id="rsvpForm" class="anim-item fade-in-up">
+                <input type="text" id="namaTamu" placeholder="Nama Lengkap Anda" required class="anim-item fade-in-up">
+                <select id="statusHadir" class="anim-item fade-in-up">
+                    <option value="Hadir">Saya Akan Hadir</option>
+                    <option value="Tidak Hadir">Maaf, Tidak Bisa Hadir</option>
+                </select>
+                <textarea id="pesanTamu" rows="3" placeholder="Tulis Ucapan Doa Restu & Selamat..." required class="anim-item fade-in-up"></textarea>
+                <button type="submit" class="btn-kirim anim-item fade-in-zoom"><i class="fa-solid fa-paper-plane"></i> Kirim Ucapan</button>
+            </form>
+            <div id="daftarUcapan" class="box-ucapan anim-item fade-in-zoom"></div>
+        </div>
+
+        <!-- SECTION 7: UCAPAN TERIMA KASIH (PALING BAWAH) -->
+        <div class="section fade-in-up" id="penutup">
+            <h2 class="anim-item fade-in-down">Terima Kasih</h2>
+            <p class="anim-item fade-in-up" style="font-size: 0.9rem; color: #666; line-height: 1.6; margin-top: 10px;">
+                Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kami.
+            </p>
+            <p class="anim-item fade-in-up" style="font-size: 0.9rem; color: #666; margin-top: 15px;">Kami yang berbahagia</p>
+            <h3 class="anim-item fade-in-zoom" style="font-family: 'Great Vibes', cursive; font-size: 2.5rem; color: #2c7a7b; margin-top: 10px; text-transform: none;">Ana & Erik</h3>
+            <p class="anim-item fade-in-up" style="font-size: 0.85rem; color: #888; margin-top: 5px;">Beserta keluarga besar</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

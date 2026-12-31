@@ -239,3 +239,18 @@ function toggleAutoScroll() {
 
 // Fitur tambahan: Otomatis mati jika layar disentuh/diusap jari
 window.addEventListener('touchmove', matikanScrollSentuhan);
+
+// 10. Logika Preloader / Loading Screen (4 Detik)
+document.body.style.overflow = 'hidden';
+
+setTimeout(() => {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+        preloader.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+
+        setTimeout(() => {
+            preloader.style.display = 'none';
+        }, 800);
+    }
+}, 4000);
